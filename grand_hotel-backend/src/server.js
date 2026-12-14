@@ -21,7 +21,11 @@ const corsOptions = {
     'http://localhost:5173',
     'http://127.0.0.1:3000',
     'http://127.0.0.1:3001',
-    'http://127.0.0.1:5173'   
+    'http://127.0.0.1:5173',
+
+    // PROD
+    'https://admin.aeroport.grandhoteldla.site',
+    'https://aeroport.grandhoteldla.site',   // front public : à vérifier
   ],
   credentials: true,
   optionsSuccessStatus: 200
